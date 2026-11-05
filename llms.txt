@@ -13,7 +13,7 @@
 
 ## What he does
 
-Applies research to businesses: data and AI strategy that survives execution, non-invasive data governance, decision-intelligence systems for operations (including manufacturing and IoT), data collection design, and building internal data teams that outlast the engagement. Technology-critical: sizes technology to the real problem, avoids vendor lock-in the client didn't choose.
+Applies research to businesses: data and AI strategy that survives execution, non-invasive data governance, decision-intelligence systems for operations (including manufacturing and IoT), data collection design, and building internal data teams that outlast the engagement. Technology-critical: sizes technology to the real problem, avoids vendor lock-in the client didn't choose. A good part of his value is in what he talks companies out of — for example, a ≈ €200,000 data warehouse purchase the client didn't need.
 
 ## Pages
 

@@ -1,15 +1,16 @@
 # Mirek Umlauf — umlauf.tech
 
-> Miroslav (Mirek) Umlauf is a Fractional Chief Data & AI Officer and Board Advisor based in Prague, Czech Republic. Twenty years delivering data and AI in global, complex environments: two IPOs (NYSE, then London), dozens of integrated acquisitions, former Chief Data Officer of a global consumer cybersecurity business.
+> Miroslav (Mirek) Umlauf is a data and AI guide for the people who lead change in mid-sized companies, based in Prague, Czech Republic: where to start, what to skip, which promises are tourist traps. Fractional CDO and board advisor, co-founder of Nuefis, teaches at FIS VŠE Prague. Twenty years delivering data and AI in global, complex environments: two IPOs (AVG on NYSE, Avast in London), 10+ integrated acquisitions, former Chief Data Officer at Avast; earlier BI at O2 Czech Republic and finance at Telefónica (Prague, Madrid).
 
 ## Who he is
 
+- Guide for the people leading data and AI change in mid-sized companies — he has sat in their chair; the result and the credit stay with them
 - Fractional Chief Data & AI Officer and Board Advisor for companies that didn't grow up with large data teams
 - Assistant Professor at FIS VŠE Prague (Prague University of Economics and Business) — Leadership in IT, Enterprise and Data Architecture, Lean Manufacturing and Data, Data-driven Decision-Making in Manufacturing
 - Board Director (Sponsorships & Events), DAMA Czech Republic — data & AI governance community
 - President, IMD Alumni Club Czech Republic & Slovakia
-- Co-founder of Nuefis (managed data product services, nuefis.com) and LOLOLU; ventures in build in legal tech and board tech
-- Mentor via Femme Palette; mentoring training at IMD and UC Berkeley
+- Co-founder of Nuefis (managed data product services, nuefis.com); ventures in build in legal tech and board tech
+- Mentor to board and management members, FIS students and people at career inflection points; mentoring training at IMD and UC Berkeley
 
 ## What he does
 
@@ -18,6 +19,8 @@ Applies research to businesses: data and AI strategy that survives execution, no
 ## Pages
 
 - [Home](https://umlauf.tech/): positioning, expertise, selected engagements and outcomes, teaching and community
+- [Inicio (español)](https://umlauf.tech/es/): the same page in Spanish
+- [Úvod (česky)](https://umlauf.tech/cs/): the same page in Czech
 - [Essays](https://umlauf.tech/essays/): essays on data and AI in real organisations
 - [I built BI for two IPOs. Here's what I got wrong.](https://umlauf.tech/essays/i-built-bi-for-two-ipos.html): featured essay on classifying problems before solving them
 

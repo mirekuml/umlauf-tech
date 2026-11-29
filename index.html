@@ -3,13 +3,19 @@
 <head>
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
-<title>Mirek Umlauf — Fractional Chief Data & AI Officer · Board Advisor</title>
+<title>Mirek Umlauf — Data &amp; AI guide · Fractional CDO</title>
 <link rel="icon" type="image/png" href="/assets/favicon.png">
-<meta name="description" content="Mirek Umlauf — Fractional Chief Data & AI Officer and Board Advisor. Twenty years delivering data and AI through two IPOs, dozens of acquisitions, and a global CDO seat.">
-<meta property="og:title" content="Mirek Umlauf — Fractional Chief Data & AI Officer · Board Advisor">
-<meta property="og:description" content="Data and AI in the places where technology and people both decide.">
+<meta name="description" content="Mirek Umlauf guides the people who lead data and AI change in mid-sized companies: where to start, what to skip, which promises are tourist traps.">
+<meta property="og:title" content="Mirek Umlauf — Data &amp; AI guide · Fractional CDO">
+<meta property="og:description" content="Mirek Umlauf guides the people who lead data and AI change in mid-sized companies: where to start, what to skip, which promises are tourist traps.">
 <meta property="og:url" content="https://umlauf.tech/">
 <meta property="og:type" content="website">
+<meta property="og:locale" content="en_US">
+<link rel="canonical" href="https://umlauf.tech/">
+<link rel="alternate" hreflang="en" href="https://umlauf.tech/">
+<link rel="alternate" hreflang="es" href="https://umlauf.tech/es/">
+<link rel="alternate" hreflang="cs" href="https://umlauf.tech/cs/">
+<link rel="alternate" hreflang="x-default" href="https://umlauf.tech/">
 <script type="application/ld+json">
 {
   "@context": "https://schema.org",
@@ -23,8 +29,7 @@
   "sameAs": [
     "https://cz.linkedin.com/in/umlauf",
     "https://dama-czech.cz",
-    "https://nuefis.com",
-    "https://lololu.cz"
+    "https://nuefis.com"
   ],
   "worksFor": {"@type": "Organization", "name": "Nuefis", "url": "https://nuefis.com"},
   "affiliation": [
@@ -38,7 +43,7 @@
 </script>
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-<link href="https://fonts.googleapis.com/css2?family=Source+Serif+4:opsz,wght@8..60,300;8..60,400;8..60,500;8..60,600&family=Inter:wght@400;500;600&display=swap" rel="stylesheet">
+<link href="https://fonts.googleapis.com/css2?family=Source+Serif+4:ital,opsz,wght@0,8..60,300..700;1,8..60,300..700&display=swap" rel="stylesheet">
 <style>
   :root {
     --bg: #f6f9fe;
@@ -50,7 +55,6 @@
     --brand: #93AEDC;
     --rule: #c9d4ea;
     --serif: 'Source Serif 4', Georgia, 'Times New Roman', serif;
-    --sans: 'Inter', -apple-system, BlinkMacSystemFont, 'Segoe UI', sans-serif;
   }
 
   * { box-sizing: border-box; }
@@ -93,10 +97,9 @@
     display: flex;
     justify-content: space-between;
     align-items: center;
-    font-family: var(--sans);
-    font-size: 13px;
+    font-family: var(--serif);
+    font-size: 15px;
     color: var(--ink-quiet);
-    letter-spacing: 0.04em;
   }
   .nav .brand {
     font-family: var(--serif);
@@ -138,10 +141,9 @@
     margin: 0 0 12px;
   }
   .hero .role {
-    font-family: var(--sans);
+    font-family: var(--serif);
     font-weight: 500;
-    font-size: 16px;
-    letter-spacing: 0.02em;
+    font-size: 18px;
     color: var(--ink);
     margin: 0 0 14px;
   }
@@ -198,9 +200,11 @@
     margin-top: 40px;
     padding-top: 24px;
     border-top: 1px solid var(--rule);
-    font-family: var(--sans);
-    font-size: 11.5px;
-    letter-spacing: 0.12em;
+    font-family: var(--serif);
+    font-weight: 600;
+    font-variation-settings: 'opsz' 8;
+    font-size: 12.5px;
+    letter-spacing: 0.1em;
     text-transform: uppercase;
     color: var(--ink-quiet);
     line-height: 1.9;
@@ -231,10 +235,11 @@
   section { padding: 88px 0 0; }
 
   section h2 {
-    font-family: var(--sans);
-    font-weight: 500;
-    font-size: 12px;
-    letter-spacing: 0.16em;
+    font-family: var(--serif);
+    font-weight: 600;
+    font-variation-settings: 'opsz' 8;
+    font-size: 13px;
+    letter-spacing: 0.1em;
     text-transform: uppercase;
     color: var(--ink-quiet);
     margin: 0 0 36px;
@@ -302,9 +307,10 @@
     background: rgba(255,255,255,.55);
   }
   .news-card time {
-    font-family: var(--sans);
-    font-size: 12px;
-    font-weight: 500;
+    font-family: var(--serif);
+    font-weight: 600;
+    font-variation-settings: 'opsz' 8;
+    font-size: 13px;
     letter-spacing: 0.06em;
     text-transform: uppercase;
     color: var(--ink-quiet);
@@ -320,8 +326,8 @@
   .news-card h4 a { color: inherit; text-decoration: none; border-bottom: 1px solid var(--rule); transition: color .15s, border-color .15s; }
   .news-card h4 a:hover { color: var(--accent); border-bottom-color: var(--accent); }
   .news-card p {
-    font-family: var(--sans);
-    font-size: 14px;
+    font-family: var(--serif);
+    font-size: 16px;
     line-height: 1.5;
     color: var(--ink-mid);
     margin: 0;
@@ -397,31 +403,32 @@
     flex-wrap: wrap;
     gap: 32px 56px;
     margin-bottom: 24px;
-    font-family: var(--sans);
-    font-size: 13px;
+    font-family: var(--serif);
+    font-size: 15px;
     color: #242c44;
   }
   footer .label {
     text-transform: uppercase;
-    letter-spacing: 0.12em;
-    font-size: 10.5px;
+    letter-spacing: 0.1em;
+    font-size: 11.5px;
     color: #3a4666;
     display: block;
     margin-bottom: 6px;
-    font-weight: 500;
+    font-weight: 600;
+    font-variation-settings: 'opsz' 8;
   }
   footer a { color: #242c44; text-decoration: none; transition: color .15s; border-bottom: 1px solid rgba(26,31,43,.3); }
   footer a:hover { color: #1a1f2b; border-bottom-color: #1a1f2b; }
   footer a.co {
     display: block;
-    width: 80px;
+    width: 56px;
     margin: 2px 0 8px -3px;
     border-bottom: none;
     opacity: .92;
     transition: opacity .15s;
   }
   footer a.co:hover { opacity: 1; }
-  footer a.co img { display: block; width: 80px; height: auto; }
+  footer a.co img { display: block; width: 56px; height: auto; }
   footer .copyright {
     font-family: var(--serif);
     font-style: italic;
@@ -451,6 +458,53 @@
     .news-card { grid-template-columns: 1fr; padding: 14px 16px; }
     .news-card time { padding-top: 0; }
   }
+
+  /* Hero: hook, lede and role line (brand revamp, Nov 2026) */
+  .hero .tagline.hook { font-size: 26px; line-height: 1.3; color: var(--ink); margin: 0 0 16px; }
+  .hero .lede { font-size: 18px; line-height: 1.6; color: var(--ink-mid); margin: 0 0 18px; }
+  .hero .role.after { font-size: 16px; color: var(--ink-quiet); margin: 0 0 40px; }
+  .hero .role.after span { white-space: nowrap; }
+  @media (max-width: 720px) {
+    .hero .tagline.hook { font-size: 21px; }
+    .hero .lede { font-size: 17px; }
+    .hero .role.after { margin-bottom: 32px; }
+  }
+
+  /* Shorter page: expandable expertise, compact teaching, earlier talks (Nov 2026) */
+  details.cap { border-bottom: 1px solid var(--rule); }
+  details.cap summary { list-style: none; cursor: pointer; display: block; position: relative; padding: 18px 36px 18px 0; }
+  details.cap summary::-webkit-details-marker { display: none; }
+  details.cap summary::after { content: "+"; position: absolute; right: 6px; top: 15px; font-size: 24px; line-height: 1; color: var(--accent); }
+  details.cap[open] summary::after { content: "\2013"; }
+  details.cap .cap-t { display: block; font-family: var(--serif); font-weight: 500; font-size: 19px; line-height: 1.3; color: var(--ink); margin-bottom: 4px; transition: color .15s; }
+  details.cap summary:hover .cap-t { color: var(--accent); }
+  details.cap .cap-s { display: block; font-size: 16px; line-height: 1.55; color: var(--ink-mid); }
+  details.cap > p { font-size: 16px; line-height: 1.65; color: var(--ink-mid); margin: 0 0 22px; padding-left: 16px; border-left: 2px solid var(--rule); }
+  .statement { font-family: var(--serif); font-weight: 500; font-size: 24px; line-height: 1.3; color: var(--ink); margin: 0 0 8px; }
+  .section-intro { font-style: italic; color: var(--ink-mid); }
+  .eng-list a { color: inherit; text-decoration: none; border-bottom: 1px solid var(--rule); transition: color .15s, border-color .15s; }
+  .eng-list a:hover { color: var(--accent); border-bottom-color: var(--accent); }
+  details.more { margin-top: 14px; }
+  details.more summary { list-style: none; cursor: pointer; display: inline-block; font-size: 15px; color: var(--ink-mid); padding: 6px 0; }
+  details.more summary::-webkit-details-marker { display: none; }
+  details.more summary::before { content: "+ "; color: var(--accent); }
+  details.more[open] summary::before { content: "\2013  "; }
+  details.more .news-list { margin-top: 12px; }
+  @media (max-width: 720px) {
+    details.cap .cap-t { font-size: 18px; }
+    .statement { font-size: 21px; }
+  }
+
+  /* Language switcher (Nov 2026) */
+  .nav .links .lang { margin-left: 28px; white-space: nowrap; }
+  .nav .links .lang a { margin-left: 0; padding: 0 3px; font-size: 13px; letter-spacing: .06em; }
+  .nav .links .lang a + a { margin-left: 6px; }
+  .nav .links .lang a[aria-current] { color: var(--ink); font-weight: 600; }
+  @media (max-width: 720px) { .nav .links .lang { margin-left: 18px; } }
+  html[lang="cs"] .hero .gns::before { content: "\201E"; }
+  html[lang="cs"] .hero .gns::after { content: "\201C"; }
+  html[lang="es"] .hero .gns::before { content: "\00AB"; }
+  html[lang="es"] .hero .gns::after { content: "\00BB"; }
 </style>
 </head>
 <body>
@@ -463,6 +517,7 @@
     <a href="#teaching">Teaching</a>
     <a href="#news">News</a>
     <a href="mailto:mirek@umlauf.tech">Contact</a>
+    <span class="lang"><a href="/" hreflang="en" lang="en" aria-current="page">EN</a><a href="/es/" hreflang="es" lang="es">ES</a><a href="/cs/" hreflang="cs" lang="cs">CZ</a></span>
   </div>
 </nav>
 
@@ -473,20 +528,18 @@
     <div class="hero-top">
       <div>
         <h1>Mirek Umlauf</h1>
-        <p class="role">Fractional Chief Data &amp; AI Officer · Board Advisor</p>
-        <p class="tagline">Data and AI in the places where technology and people both decide.</p>
+        <p class="tagline hook">You lead the change. I know the route.</p>
+        <p class="lede">I've sat in your chair, and I keep scouting what works now in data and AI. Where to start, what to skip, which promises are tourist traps — and a plan your management will back.</p>
+        <p class="role after"><span>Fractional CDO</span> · <span>Board Advisor</span> · <span>Teaching at FIS VŠE Prague</span></p>
       </div>
       <div class="portrait"><img src="/assets/portrait.jpg" alt="Mirek Umlauf" style="width:100%;height:100%;object-fit:cover;display:block;"></div>
     </div>
 
-    <p>Twenty years delivering data and AI in global, complex environments — two IPOs (NYSE, then London), dozens of integrated acquisitions globally, Chief Data Officer of a global consumer cybersecurity business. The industries varied; the pattern didn't.</p>
+    <p>You've been asked to lead the change. You have capable people, not enough time, and five vendors with very good slides. You want to move fast without building next year's debt, and you want the result to be yours.</p>
 
-    <p>Today I sit on the other side of the table — alongside boards and leadership teams, often in companies that didn't grow up with large data teams. Teaching and research at FIS VŠE keeps the practice honest.</p>
+    <p>I walk the route with you. I show you where it gets slippery. And when you take it upstairs, the spotlight is yours.</p>
 
-    <div class="scrutiny">
-      <span class="big">Technology deserves scrutiny, not faith.</span>
-      <p>Count on me to ask the hard questions before the expensive decisions: name the real problem, size the technology to it, match the architecture to your skills — and choose deliberately what gets locked in. Commitment can build advantage; it just shouldn't be a vendor choosing where you commit.</p>
-    </div>
+    <p>Twenty years delivering data and AI — two IPOs (AVG on NYSE, Avast in London), 10+ integrated acquisitions, Chief Data Officer at Avast. Before that, BI at O2 and finance at Telefónica in Prague and Madrid. The industries varied; the pattern didn't.</p>
 
     <p class="gns">Geek – Nerd – Suit: fluent in research, fluent in data, fluent in the boardroom.</p>
 
@@ -495,117 +548,122 @@
     </div>
   </header>
 
-  <!-- 2. Two statements -->
-  <div class="statements">
-    <p>Companies where data and AI are decided by people who understand both the technology and the business — and where working with them makes people grow.</p>
-    <p>Execute at a cost the business would choose again. Bring what research actually knows into the Monday-morning business. Leave every team — and myself — more capable each year.</p>
-  </div>
-
-  <!-- 3. Expertise -->
+  <!-- 2. Expertise -->
   <section id="expertise">
     <h2>Expertise</h2>
 
     <div class="prominent">
       <h3>Research in one hand, the P&amp;L in the other</h3>
-      <p>The gap in most companies isn't awareness of AI — it's practical use. That's the gap I close, and not only for AI: for every data technology the business already owns. I apply research to businesses — bringing what the science actually knows into functions that have to use it Monday morning — and I develop the same people to get measurably better in both halves of the job: the technology <em>and</em> the leadership.</p>
+      <p>The gap in most companies isn't awareness of AI — it's practical use. I close it for every data technology the business already owns, not only for AI.</p>
     </div>
 
-    <div class="cap-block">
-      <h4>Patterns — from architecture to the anatomy of the firm</h4>
+    <details class="cap">
+      <summary><span class="cap-t">Patterns — from architecture to the anatomy of the firm</span><span class="cap-s">Teams, processes and data diagnosed as one system. The fix is rarely another platform.</span></summary>
       <p>Technology has proven architecture patterns; so does everything around it — how teams are shaped, how change takes hold, how business model and process connect to data. I diagnose them together, as one anatomy. Structure creates outcomes: everyone says they want to be data-driven; few build the structure that produces it. That's why the fix is usually not another platform. A good part of my value is in <a href="#talked-out-of">what I talk companies out of</a>.</p>
-    </div>
+    </details>
 
-    <div class="cap-block">
-      <h4>Designing the data you'll wish you had</h4>
+    <details class="cap">
+      <summary><span class="cap-t">Designing the data you'll wish you had</span><span class="cap-s">Data captured for two readers: your people, and the AI agents that help them.</span></summary>
       <p>A "data problem" is usually a problem about how the company sees itself — what counts as a customer, where the margin sits. I know what to ask the data, which answers to mistrust — and that missing data can't be backfilled. So I design collection and capture — process events, customer signals, IoT and sensor data — for two readers: your people, and the AI agents that help them run the business. Both need to know, fast, what's actually going on.</p>
-    </div>
+    </details>
 
-    <div class="cap-block">
-      <h4>AI and decision systems for operations</h4>
+    <details class="cap">
+      <summary><span class="cap-t">AI and decision systems for operations</span><span class="cap-s">Decision layers on production and operations data. See earlier, decide faster.</span></summary>
       <p>Decision-intelligence layers on production, operations, and customer data — systems that help people see earlier and decide faster. Especially in manufacturing and industrial environments, where data and decisions are most directly tied.</p>
-    </div>
+    </details>
 
-    <div class="cap-block">
-      <h4>Data &amp; AI governance, non-invasive</h4>
+    <details class="cap">
+      <summary><span class="cap-t">Data &amp; AI governance, non-invasive</span><span class="cap-s">Governance that formalises the accountability already in the business.</span></summary>
       <p>Data treated as a product, ownership inside operations, governance that formalises the accountability already in the business. The discipline I also serve on the board of DAMA Czech Republic.</p>
-    </div>
+    </details>
 
-    <div class="cap-block">
-      <h4>Teams that survive me — and experts I don't have to search for</h4>
+    <details class="cap">
+      <summary><span class="cap-t">Teams that survive me — and experts I don't have to search for</span><span class="cap-s">Your people end up owning it. When a true specialist is needed, I bring one I've known for years.</span></summary>
       <p>Engineers, analysts, and platform people who deliver in operationally-led environments. When the work needs a true specialist, I bring in someone I've known for years — not a CV from a database. And I work through the incumbent CIO and IT leadership, not around them.</p>
-    </div>
+    </details>
   </section>
 
-  <!-- 4. Work & ventures -->
+  <!-- 3. Work & ventures -->
   <section id="work">
     <h2>Work &amp; ventures</h2>
     <ul class="eng-list">
-      <li><span class="who">Construction logistics group, €1bn</span> — <span class="what">IT and operating-model transformation, Conway's law in practice</span></li>
-      <li><span class="who">Global industrial controls manufacturer</span> — <span class="what">introduction of BI</span></li>
-      <li><span class="who">CEE pharmacy retail chain</span> — <span class="what">data governance and big data training</span></li>
-      <li><span class="who">Private clinic</span> — <span class="what">multi-year ~$10M digital transformation</span></li>
-      <li><span class="who">Mid-sized manufacturer</span> — <span class="what">IT transformation</span></li>
-      <li><span class="who">Manufacturing companies</span> — <span class="what">customized data modeling training</span></li>
-      <li><span class="who">Marketing research firm</span> — <span class="what">data warehouse consolidation</span></li>
-      <li><span class="who">European fintech</span> — <span class="what">first analytical data layer</span></li>
-      <li><span class="who">Legal tech</span> — <span class="what">knowledge engineering: ontologies and knowledge graphs for complex legal agendas</span></li>
+      <li><span class="who">Two ERPs, one data warehouse</span> — <span class="what">first executive dashboard in production three months from contract.</span></li>
+      <li><span class="who">Month-end close moved from day 15 to day 3.</span></li>
+      <li><span class="who">An internal team, business and IT trained together</span> — <span class="what">now runs its own data warehouse.</span></li>
+      <li><span class="who">Patient analytics for 3,000 patients a month</span> — <span class="what">healthcare-grade privacy at €3,000 a year.</span></li>
+      <li><span class="who">Data due diligence for an acquisition</span> — <span class="what">delivered in three weeks.</span></li>
+      <li><span class="who">Millions of USD in licence savings</span> — <span class="what">after migrating a large-scale data warehouse to open source.</span></li>
+      <li><span class="who">€1bn construction logistics group</span> — <span class="what">IT and operating-model transformation, Conway's law in practice.</span></li>
     </ul>
+    <p class="refs-note">Also: industrial controls, pharmacy retail, fintech, marketing research, private healthcare, legal tech.</p>
     <h2 id="talked-out-of" style="margin-top: 48px;">What I talked clients out of</h2>
+    <p class="statement">Technology deserves scrutiny, not faith.</p>
     <p>Sometimes the best outcome is a purchase that never happened.</p>
     <ul class="eng-list">
       <li><span class="who">A data warehouse the client was about to buy — and didn't need.</span> <span class="what">Avoided: ≈ €200,000.</span></li>
       <li><span class="who">A transformation programme reduced by 40%</span> — <span class="what">with no loss of outcome.</span></li>
-      <li><span class="who">Millions of USD in licence savings</span> — <span class="what">after migrating a large-scale data warehouse to open source.</span></li>
-    </ul>
-    <h2 style="margin-top: 48px;">Selected outcomes</h2>
-    <ul class="eng-list">
-      <li><span class="who">Hundreds of spreadsheets retired</span> — <span class="what">right information, right time, one source.</span></li>
-      <li><span class="who">Month-end close from day 15 to day 3.</span></li>
-      <li><span class="who">A full data warehouse consolidating two ERPs, first executive dashboard in production</span> — <span class="what">three months from contract.</span></li>
-      <li><span class="who">IPO data readiness in four months</span> — <span class="what">passed every audit.</span></li>
-      <li><span class="who">Data due diligence for an acquisition</span> — <span class="what">delivered in three weeks.</span></li>
-      <li><span class="who">Patient analytics for 3,000 patients a month</span> — <span class="what">healthcare-grade privacy compliance at €3,000 a year.</span></li>
-      <li><span class="who">An internal team — business and IT trained together</span> — <span class="what">runs their data warehouse themselves.</span></li>
     </ul>
     <p class="refs-note">Named references — and my exact role in each outcome — available in conversation.</p>
 
     <p>Entrepreneurship is the other half. I've co-founded four data companies. One failed and paid for the lesson; <a href="https://nuefis.com">Nuefis</a> works and stays profitable; two are in build — legal tech and board tech. No unicorn stories.</p>
   </section>
 
-  <!-- 5. Teaching & community -->
+  <!-- 4. Teaching & community -->
   <section id="teaching">
     <h2>Teaching &amp; community</h2>
-
-    <div class="cap-block">
-      <h4><a href="https://fis.vse.cz">FIS VŠE</a> — Assistant Professor</h4>
-      <p>Leadership in IT, Enterprise and Data Architecture, Lean Manufacturing and Data, Data-driven Decision-Making in Manufacturing — across the master's and IT Management MBA. Research projects and bringing AI into teaching itself, working with large automotive groups, companies like Siemens, and vendors of data technologies.</p>
-    </div>
-
-    <div class="cap-block">
-      <h4><a href="https://www.controlling.cz">Controller Institut</a> — hard data-skills training and data analytics</h4>
-      <p>Years of training practice before academia, under the Controller Institut (controlling.cz). Together, 1,500+ executives and students.</p>
-    </div>
-
-    <div class="cap-block">
-      <h4>Mentoring</h4>
-      <p>Board and management members, FIS students, career inflection points via Femme Palette. My own training: IMD and UC Berkeley.</p>
-    </div>
-
-    <div class="cap-block">
-      <h4><a href="https://dama-czech.cz">DAMA Czech Republic</a> — Board Director, Sponsorships &amp; Events · volunteer</h4>
-      <p>Advancing data &amp; AI governance as a discipline in the region.</p>
-    </div>
-
-    <div class="cap-block">
-      <h4><a href="https://www.imd.org/alumni/czechslovakia/">IMD Alumni Club CZ &amp; SK</a> — President, volunteer</h4>
-      <p>A network of people who share the belief that learning doesn't stop at the diploma.</p>
-    </div>
+    <p class="section-intro">Teaching and research keep the practice honest.</p>
+    <ul class="eng-list">
+      <li><span class="who"><a href="https://fis.vse.cz">FIS VŠE</a> — Assistant Professor</span> — <span class="what">leadership in IT, data architecture and data-driven decisions in manufacturing; applied AI research with industry partners.</span></li>
+      <li><span class="who"><a href="https://www.controlling.cz">Controller Institut</a></span> — <span class="what">years of data-skills training before academia. 1,500+ executives and students trained in companies and at universities.</span></li>
+      <li><span class="who">Mentoring</span> — <span class="what">board and management members, FIS students, people at career inflection points. Trained at IMD and UC Berkeley.</span></li>
+      <li><span class="who"><a href="https://dama-czech.cz">DAMA Czech Republic</a> — Board Director</span> — <span class="what">advancing data &amp; AI governance in the region.</span></li>
+      <li><span class="who"><a href="https://www.imd.org/alumni/czechslovakia/">IMD Alumni Club CZ &amp; SK</a> — President</span> — <span class="what">for people who believe learning doesn't stop at the diploma.</span></li>
+    </ul>
   </section>
 
-  <!-- 6. News -->
+  <!-- 5. News -->
   <section id="news">
-    <h2>News · Recent talks</h2>
+    <h2>News · Talks &amp; events</h2>
     <div class="news-list">
+      <article class="news-card">
+        <time datetime="2026-12-03">3 Dec 2026</time>
+        <div>
+          <h4>Everyone their own librarian: a second brain for people who keep everything because “it might come in handy”</h4>
+          <p><a href="https://libcon-tau.vercel.app/">LIB CON 2026</a> · Microsoft, Prague · upcoming</p>
+        </div>
+      </article>
+      <article class="news-card">
+        <time datetime="2026-11-28">28 Nov 2026</time>
+        <div>
+          <h4>Jury member · 4FIS Hackathon</h4>
+          <p><a href="https://hackathon.4fis.cz">4FIS Hackathon 2026</a> · two days, three real company challenges · xPORT VŠE, Prague</p>
+        </div>
+      </article>
+      <article class="news-card">
+        <time datetime="2026-11-26">26 Nov 2026</time>
+        <div>
+          <h4>From Oceans to Archives: Intelligence in the Age of AI</h4>
+          <p>Organised and hosted · speaker Jan Černý (FIS VŠE) · <a href="https://www.imd.org/alumni/czechslovakia/">IMD Alumni Club CZ &amp; SK</a>, Prague</p>
+        </div>
+      </article>
+      <article class="news-card">
+        <time datetime="2026-11-19">19 Nov 2026</time>
+        <div>
+          <h4>Three things AI needs before it can get anything reliable out of your data</h4>
+          <p><a href="https://www.kursy.cz/ai-finance/">AI-Driven Finance 2026</a> · CIIRC, Prague</p>
+        </div>
+      </article>
+      <article class="news-card">
+        <time datetime="2026-11-03">3 Nov 2026</time>
+        <div>
+          <h4>A map for agents: what AI agents need to build and run a data warehouse</h4>
+          <p><a href="https://datafestival.vse.cz">Data Festival VŠE 2026</a> · Prague University of Economics and Business</p>
+        </div>
+      </article>
+    </div>
+    <details class="more">
+      <summary>Earlier talks</summary>
+      <div class="news-list">
       <article class="news-card">
         <time datetime="2026-10-06">6 Oct 2026</time>
         <div>
@@ -634,10 +692,11 @@
           <p>MoodleMoot 2026 · LMS Moodle in higher education</p>
         </div>
       </article>
-    </div>
+      </div>
+    </details>
   </section>
 
-  <!-- 7. Close -->
+  <!-- 6. Close -->
   <div class="close-line">
     <p class="policy">A few clients at a time, by design — and everything documented, so nothing depends on my calendar.</p>
     <p>No newsletter, no funnel. If you're facing a decision like these, write me: <a href="mailto:mirek@umlauf.tech">mirek@umlauf.tech</a></p>
@@ -657,8 +716,7 @@
     </div>
     <div>
       <span class="label">Companies</span>
-      <a href="https://nuefis.com" class="co"><img src="/assets/nuefis-logo.png" alt="Nuefis" width="80" height="56"></a>
-      <a href="https://lololu.cz">LOLOLU</a>
+      <a href="https://nuefis.com" class="co"><img src="/assets/nuefis-logo.png" alt="Nuefis" width="56" height="39"></a>
     </div>
   </div>
   <div class="copyright">© 2026 Mirek Umlauf · Built for boards, not bots.</div>
